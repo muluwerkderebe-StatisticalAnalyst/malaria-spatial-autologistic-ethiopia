@@ -6,7 +6,7 @@
 
 **Authors:** Yamral M. Warkaw, Aweke A. Mitku, Melkamu A. Zeru*, and Muluwerk Ayele  
 **Published in:** *PLOS ONE*, Volume 17, Issue 5, e0268186 (May 20, 2022)  
-**Paper Link:** [Read Full Article (Open Access)](https://doi.org)
+
 
 ---
 
